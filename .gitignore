@@ -46,3 +46,5 @@ pkg
 #
 # For kdevelop:
 *.kdev4
+config.bat
+node_modules
