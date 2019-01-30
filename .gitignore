@@ -51,3 +51,5 @@
 /gemfiles/Gemfile.rails-master.lock
 
 .localeapp
+config.bat
+node_modules
